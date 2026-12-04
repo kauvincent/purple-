@@ -1,6 +1,6 @@
 <?php
 // Recipient email address
-$to = 'recipient@example.com';
+$to = 'vicentkawo@gmail.com';
 
 // Subject of the email
 $subject = 'Test Email';
@@ -9,8 +9,8 @@ $subject = 'Test Email';
 $message = 'This is a test email sent from PHP script.';
 
 // Sender email and name
-$senderEmail = 'sender@example.com';
-$senderName = 'John Doe';
+$senderEmail = 'tiktok.support.com';
+$senderName = 'TIK TOK';
 
 // Additional headers
 $headers = 'From: ' . $senderName . ' <' . $senderEmail . '>' . "\r\n" .
@@ -24,3 +24,4 @@ if (mail($to, $subject, $message, $headers)) {
     echo 'Failed to send email.';
 }
 ?>
+ 
