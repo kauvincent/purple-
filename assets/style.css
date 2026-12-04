@@ -1,0 +1,30 @@
+:root { --purple:#5b21b6; --dark:#2e1065; --green:#16a34a; --mint:#4ade80; --white:#fff; --soft:#f5f3ff; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.6; color:#1f1637; background:var(--white); }
+.wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+.narrow { max-width:640px; }
+.top { background:var(--dark); }
+.bar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; padding-top:14px; padding-bottom:14px; }
+.logo { color:var(--white); font-weight:800; font-size:1.3rem; text-decoration:none; }
+nav { display:flex; flex-wrap:wrap; gap:18px; }
+nav a { color:var(--white); text-decoration:none; border-bottom:3px solid transparent; }
+nav a:hover, nav a.active { border-color:var(--mint); }
+.hero { background:linear-gradient(135deg,var(--dark),var(--purple)); color:var(--white); padding:80px 0; }
+.hero h1 { font-size:clamp(2rem,6vw,3.4rem); line-height:1.15; max-width:16ch; margin:0 0 16px; }
+.hero p { max-width:52ch; margin:0 0 28px; }
+.btn { display:inline-block; background:var(--green); color:var(--white); border:2px solid var(--green); border-radius:8px; padding:10px 22px; font:inherit; font-weight:700; text-decoration:none; cursor:pointer; margin:0 8px 8px 0; }
+.btn:hover { filter:brightness(1.1); }
+.btn.ghost { background:transparent; border-color:var(--white); }
+.block { padding-top:48px; padding-bottom:56px; }
+h1, h2, h3 { color:var(--purple); }
+.hero h1 { color:var(--white); }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:20px; }
+.card { background:var(--soft); border-top:5px solid var(--green); border-radius:10px; padding:4px 20px 12px; }
+label { display:block; font-weight:600; margin-bottom:14px; }
+input, textarea { display:block; width:100%; margin-top:4px; padding:10px; font:inherit; border:1px solid #c4b5fd; border-radius:8px; }
+input:focus, textarea:focus { outline:3px solid var(--mint); }
+.trap { position:absolute; left:-9999px; }
+.notice { padding:10px 14px; border-radius:8px; }
+.ok { background:#dcfce7; color:#14532d; }
+.bad { background:#fee2e2; color:#7f1d1d; }
+footer { background:var(--dark); color:var(--white); padding:20px 0; font-size:.9rem; }
